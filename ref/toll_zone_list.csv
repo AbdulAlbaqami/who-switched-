@@ -1,0 +1,258 @@
+pu_zone,borough,zone_name,pickups,share_paid,label
+230,Manhattan,Times Sq/Theatre District,696639,0.9952529215275057,inside
+100,Manhattan,Garment District,310603,0.9948905837998989,inside
+163,Manhattan,Midtown North,467041,0.9945722110050296,inside
+164,Manhattan,Midtown South,572728,0.9944912768364739,inside
+48,Manhattan,Clinton East,549533,0.9944698498543308,inside
+186,Manhattan,Penn Station/Madison Sq West,354825,0.9943521454238005,inside
+224,Manhattan,Stuy Town/Peter Cooper Village,117436,0.9942436731496305,inside
+161,Manhattan,Midtown Center,686793,0.9940724497774439,inside
+68,Manhattan,East Chelsea,614603,0.9938073846043707,inside
+211,Manhattan,SoHo,327435,0.9937819719944416,inside
+162,Manhattan,Midtown East,456423,0.9937777018248423,inside
+125,Manhattan,Hudson Sq,212660,0.9936424339320982,inside
+148,Manhattan,Lower East Side,569466,0.9935957546192398,inside
+170,Manhattan,Murray Hill,523708,0.9935593880559396,inside
+229,Manhattan,Sutton Place/Turtle Bay North,333083,0.9934971163343671,inside
+113,Manhattan,Greenwich Village North,348629,0.9933683084310255,inside
+79,Manhattan,East Village,725410,0.9933444534814795,inside
+144,Manhattan,Little Italy/NoLiTa,397220,0.9933110115301345,inside
+114,Manhattan,Greenwich Village South,364892,0.9929184525832301,inside
+107,Manhattan,Gramercy,441629,0.9928446727909626,inside
+234,Manhattan,Union Sq,625751,0.99280864113681,inside
+249,Manhattan,West Village,523611,0.9928057279163348,inside
+90,Manhattan,Flatiron,390899,0.9927551618192935,inside
+12,Manhattan,Battery Park,4525,0.9924861878453038,inside
+45,Manhattan,Chinatown,144162,0.9922032158266395,inside
+233,Manhattan,UN/Turtle Bay South,317410,0.9917708956869664,inside
+231,Manhattan,TriBeCa/Civic Center,650792,0.990726683794515,inside
+137,Manhattan,Kips Bay,313987,0.990601521719052,inside
+158,Manhattan,Meatpacking/West Village West,329517,0.9900065853962011,inside
+232,Manhattan,Two Bridges/Seward Park,242733,0.9893216002768473,inside
+209,Manhattan,Seaport,118571,0.9892300815545116,inside
+87,Manhattan,Financial District North,338846,0.9879384735248461,inside
+4,Manhattan,Alphabet City,173223,0.9874150661286318,inside
+246,Manhattan,West Chelsea/Hudson Yards,598886,0.9841706100994179,inside
+50,Manhattan,Clinton West,303279,0.9835959627933355,inside
+261,Manhattan,World Trade Center,206044,0.9667837937527907,inside
+88,Manhattan,Financial District South,135539,0.9615166114550056,inside
+13,Manhattan,Battery Park City,256473,0.9576524624424403,inside
+142,Manhattan,Lincoln Square East,376984,0.6923742121681556,check on map
+237,Manhattan,Upper East Side South,472712,0.646689739206959,check on map
+143,Manhattan,Lincoln Square West,296215,0.6421146802153841,check on map
+43,Manhattan,Central Park,70540,0.6372696342500709,check on map
+141,Manhattan,Lenox Hill West,379822,0.5847133657344756,check on map
+140,Manhattan,Lenox Hill East,346496,0.5362370705578131,check on map
+138,Queens,LaGuardia Airport,1061796,0.424340457112289,outside
+239,Manhattan,Upper West Side South,355733,0.4228424127084077,outside
+262,Manhattan,Yorkville East,205822,0.42131064706396787,outside
+236,Manhattan,Upper East Side North,415034,0.4089761320759263,outside
+263,Manhattan,Yorkville West,313969,0.39711245377728377,outside
+66,Brooklyn,DUMBO/Vinegar Hill,209640,0.36339916046556003,outside
+238,Manhattan,Upper West Side North,295372,0.301115203878499,outside
+33,Brooklyn,Brooklyn Heights,269178,0.27435748835343154,outside
+132,Queens,JFK Airport,997292,0.2655059902215199,outside
+194,Manhattan,Randalls Island,10765,0.25536460752438456,outside
+256,Brooklyn,Williamsburg (South Side),483290,0.25079351941898237,outside
+145,Queens,Long Island City/Hunters Point,476181,0.24654700628542509,outside
+151,Manhattan,Manhattan Valley,166315,0.24632173886901362,outside
+202,Manhattan,Roosevelt Island,36884,0.24563496366988397,outside
+146,Queens,Long Island City/Queens Plaza,141277,0.24162460980909845,outside
+34,Brooklyn,Brooklyn Navy Yard,48270,0.23070229956494717,outside
+54,Brooklyn,Columbia Street,34350,0.22873362445414847,outside
+255,Brooklyn,Williamsburg (North Side),569697,0.22872158357863917,outside
+65,Brooklyn,Downtown Brooklyn/MetroTech,263304,0.2263923069911585,outside
+24,Manhattan,Bloomingdale,79956,0.22476111861523837,outside
+112,Brooklyn,Greenpoint,553235,0.21639628729201876,outside
+166,Manhattan,Morningside Heights,249720,0.21494073362165625,outside
+52,Brooklyn,Cobble Hill,92435,0.20283442418997133,outside
+75,Manhattan,East Harlem South,373358,0.19687806341366731,outside
+40,Brooklyn,Carroll Gardens,138749,0.1883112671082314,outside
+195,Brooklyn,Red Hook,104379,0.17636689372383335,outside
+97,Brooklyn,Fort Greene,381960,0.17501047230076447,outside
+25,Brooklyn,Boerum Hill,338121,0.17448191623708673,outside
+80,Brooklyn,East Williamsburg,432232,0.16254465194617707,outside
+152,Manhattan,Manhattanville,128282,0.16215836984144308,outside
+49,Brooklyn,Clinton Hill,358701,0.1559460386226969,outside
+226,Queens,Sunnyside,350188,0.15410008338378242,outside
+116,Manhattan,Hamilton Heights,263966,0.13224809255737482,outside
+193,Queens,Queensbridge/Ravenswood,84524,0.13212815295064123,outside
+7,Queens,Astoria,549147,0.13023653047362546,outside
+257,Brooklyn,Windsor Terrace,87691,0.12847384566261075,outside
+189,Brooklyn,Prospect Heights,217183,0.12531367556392536,outside
+179,Queens,Old Astoria,202703,0.12461581723013473,outside
+41,Manhattan,Central Harlem,381310,0.1242951928876767,outside
+181,Brooklyn,Park Slope,573095,0.12115966811785131,outside
+244,Manhattan,Washington Heights South,448557,0.12053986449882624,outside
+243,Manhattan,Washington Heights North,315730,0.11993792164190922,outside
+74,Manhattan,East Harlem North,408512,0.1162634145386182,outside
+106,Brooklyn,Gowanus,121652,0.10561273139775754,outside
+42,Manhattan,Central Harlem North,524386,0.10530982901908137,outside
+37,Brooklyn,Bushwick South,621156,0.1024573537082472,outside
+157,Queens,Maspeth,177595,0.09764914552774571,outside
+128,Manhattan,Inwood Hill Park,16782,0.09736622571803122,outside
+17,Brooklyn,Bedford,480762,0.09312924066377959,outside
+120,Manhattan,Highbridge Park,5404,0.09030347890451518,outside
+36,Brooklyn,Bushwick North,459102,0.08898240478150825,outside
+225,Brooklyn,Stuyvesant Heights,460124,0.0880979909763455,outside
+8,Queens,Astoria Park,1295,0.08725868725868725,outside
+190,Brooklyn,Prospect Park,27575,0.08689029918404352,outside
+200,Bronx,Riverdale/North Riverdale/Fieldston,119794,0.0849959096448904,outside
+223,Queens,Steinway,281168,0.08499189096910033,outside
+228,Brooklyn,Sunset Park West,285495,0.08429919963572041,outside
+260,Queens,Woodside,248860,0.08385437595435184,outside
+127,Manhattan,Inwood,209390,0.08359998089689097,outside
+111,Brooklyn,Green-Wood Cemetery,1731,0.08203350664355864,outside
+83,Queens,Elmhurst/Maspeth,133951,0.07774484699628968,outside
+133,Brooklyn,Kensington,114348,0.07433448770420122,outside
+14,Brooklyn,Bay Ridge,319680,0.07418981481481482,outside
+198,Queens,Ridgewood,361716,0.0728554998949452,outside
+31,Bronx,Bronx Park,18475,0.0705277401894452,outside
+67,Brooklyn,Dyker Heights,103262,0.06953187038794523,outside
+160,Queens,Middle Village,125076,0.06808660334516614,outside
+168,Bronx,Mott Haven/Port Morris,378397,0.06653858249404726,outside
+70,Queens,East Elmhurst,129011,0.0649401988977684,outside
+27,Queens,Breezy Point/Fort Tilden/Riis Beach,1749,0.06460834762721555,outside
+92,Queens,Flushing,296258,0.06369110707558952,outside
+61,Brooklyn,Crown Heights North,750633,0.06300815445097671,outside
+93,Queens,Flushing Meadows-Corona Park,17512,0.06292827775239836,outside
+196,Queens,Rego Park,148172,0.06103717301514456,outside
+89,Brooklyn,Flatbush/Ditmas Park,464525,0.06045745654162855,outside
+217,Brooklyn,South Williamsburg,116080,0.06044107512060648,outside
+95,Queens,Forest Hills,387205,0.05838767577898012,outside
+227,Brooklyn,Sunset Park East,146221,0.05758406795193577,outside
+129,Queens,Jackson Heights,438176,0.0570090557219017,outside
+62,Brooklyn,Crown Heights South,216277,0.05523009843857646,outside
+188,Brooklyn,Prospect-Lefferts Gardens,440150,0.05276155855958196,outside
+59,Bronx,Crotona Park,6730,0.0524517087667162,outside
+220,Bronx,Spuyten Duyvil/Kingsbridge,205988,0.05229916305804221,outside
+56,Queens,Corona,170869,0.05187014613534345,outside
+119,Bronx,Highbridge,195849,0.05030406078152046,outside
+82,Queens,Elmhurst,406511,0.04726563364828996,outside
+85,Brooklyn,Erasmus,181564,0.04671080170077769,outside
+178,Brooklyn,Ocean Parkway South,64229,0.046147378909838235,outside
+96,Queens,Forest Park/Highland Park,6634,0.04582454024721134,outside
+69,Bronx,East Concourse/Concourse Village,298535,0.04462123369119199,outside
+235,Bronx,University Heights/Morris Heights,249874,0.04458246956466059,outside
+247,Bronx,West Concourse,293480,0.043144336922447867,outside
+147,Bronx,Longwood,124308,0.04296585899539852,outside
+22,Brooklyn,Bensonhurst West,203420,0.04243928817225445,outside
+159,Bronx,Melrose South,269403,0.042330634773926054,outside
+11,Brooklyn,Bath Beach,66856,0.04225499581189422,outside
+241,Bronx,Van Cortlandt Village,220109,0.040016537261084284,outside
+248,Bronx,West Farms/Bronx River,144133,0.0398590191004142,outside
+165,Brooklyn,Midwood,186767,0.03943951554610825,outside
+167,Bronx,Morrisania/Melrose,220563,0.03916794747985836,outside
+58,Bronx,Country Club,18887,0.0391274421559803,outside
+182,Bronx,Parkchester,156607,0.038970160976201575,outside
+20,Bronx,Belmont,174264,0.038303952623605565,outside
+136,Bronx,Kingsbridge Heights,156070,0.038181585186134424,outside
+192,Queens,Queensboro Hill,74708,0.03801467045028645,outside
+135,Queens,Kew Gardens Hills,105941,0.03753976269810555,outside
+15,Queens,Bay Terrace/Fort Totten,39807,0.03705378451026201,outside
+21,Brooklyn,Bensonhurst East,156022,0.036507671994975066,outside
+102,Queens,Glendale,135827,0.03614892473514102,outside
+53,Queens,College Point,82780,0.035709108480309254,outside
+175,Queens,Oakland Gardens,45536,0.035686050597329586,outside
+252,Queens,Whitestone,73501,0.03560495775567679,outside
+177,Brooklyn,Ocean Hill,239021,0.03539019584053284,outside
+64,Queens,Douglaston,37287,0.03534744012658567,outside
+55,Brooklyn,Coney Island,153605,0.03527879951824485,outside
+123,Brooklyn,Homecrest,185472,0.0352020790200138,outside
+171,Queens,Murray Hill-Queens,113724,0.0349002849002849,outside
+73,Queens,East Flushing,60074,0.034790425142324465,outside
+183,Bronx,Pelham Bay,74366,0.034491568727644355,outside
+6,Staten Island,Arrochar/Fort Wadsworth,33324,0.034299603889088946,outside
+212,Bronx,Soundview/Bruckner,157592,0.03422762576780547,outside
+169,Bronx,Mount Hope,276816,0.03417793769146292,outside
+154,Brooklyn,Marine Park/Floyd Bennett Field,3754,0.03356419818859883,outside
+184,Bronx,Pelham Bay Park,10319,0.03323965500532997,outside
+121,Queens,Hillcrest/Pomonok,135242,0.033184957335738896,outside
+28,Queens,Briarwood/Jamaica Hills,143883,0.03296428348032777,outside
+60,Bronx,Crotona Park East,134461,0.03276786577520619,outside
+46,Bronx,City Island,9450,0.03259259259259259,outside
+176,Staten Island,Oakwood,20441,0.03238589110121814,outside
+185,Bronx,Pelham Parkway,190722,0.031438428707752646,outside
+9,Queens,Auburndale,51141,0.031227390938777105,outside
+126,Bronx,Hunts Point,186677,0.031176845567477515,outside
+253,Queens,Willets Point,1098,0.030965391621129327,outside
+258,Queens,Woodhaven,188166,0.030813218115918924,outside
+30,Queens,Broad Channel,2428,0.030477759472817133,outside
+71,Brooklyn,East Flatbush/Farragut,246968,0.030396650578212562,outside
+108,Brooklyn,Gravesend,84632,0.03031950089800548,outside
+78,Bronx,East Tremont,260776,0.03031720710494831,outside
+134,Queens,Kew Gardens,131818,0.03026900726759623,outside
+153,Manhattan,Marble Hill,54920,0.030098324836125272,outside
+173,Queens,North Corona,140173,0.030005778573619742,outside
+94,Bronx,Fordham South,123832,0.02979843659151108,outside
+204,Staten Island,Rossville/Woodrow,15234,0.029539188656951557,outside
+208,Bronx,Schuylerville/Edgewater Park,187117,0.02936130869990434,outside
+250,Bronx,Westchester Village/Unionport,146548,0.029341922100608674,outside
+201,Queens,Rockaway Park,32963,0.02927524800533932,outside
+118,Staten Island,Heartland Village/Todt Hill,57910,0.02895872906233811,outside
+213,Bronx,Soundview/Castle Hill,283965,0.028806366981846354,outside
+214,Staten Island,South Beach/Dongan Hills,50545,0.028667523988525078,outside
+29,Brooklyn,Brighton Beach,117369,0.028286855984118463,outside
+131,Queens,Jamaica Estates,91517,0.028125921959854455,outside
+98,Queens,Fresh Meadows,54319,0.028074890922145105,outside
+32,Bronx,Bronxdale,146084,0.027785383751814025,outside
+150,Brooklyn,Manhattan Beach,60393,0.027552862086665672,outside
+57,Queens,Corona,11995,0.027094622759483118,outside
+16,Queens,Bayside,114883,0.02671413525064631,outside
+47,Bronx,Claremont/Bathgate,199249,0.026514562180989618,outside
+149,Brooklyn,Madison,145169,0.026307269458355435,outside
+63,Brooklyn,Cypress Hills,184272,0.026108144482069984,outside
+251,Staten Island,Westerleigh,44973,0.025504191403731127,outside
+26,Brooklyn,Borough Park,332921,0.025471508255712316,outside
+18,Bronx,Bedford Park,280645,0.025444957152274225,outside
+240,Bronx,Van Cortlandt Park,38080,0.025078781512605043,outside
+174,Bronx,Norwood,253191,0.024969291957455043,outside
+84,Staten Island,Eltingville/Annadale/Prince's Bay,26611,0.023937469467513434,outside
+124,Queens,Howard Beach,86991,0.023347242818222574,outside
+210,Brooklyn,Sheepshead Bay,186386,0.02283969826059897,outside
+265,N/A,Outside of NYC,2163,0.022653721682847898,outside
+38,Queens,Cambria Heights,72357,0.022402808297745897,outside
+259,Bronx,Woodlawn/Wakefield,196832,0.022267720695821818,outside
+221,Staten Island,Stapleton,83589,0.02215602531433562,outside
+172,Staten Island,New Dorp/Midland Beach,37076,0.02195490344157946,outside
+245,Staten Island,West Brighton,46364,0.02152532137002847,outside
+197,Queens,Richmond Hill,253344,0.02138199444233927,outside
+155,Brooklyn,Marine Park/Mill Basin,159690,0.021216106205773688,outside
+3,Bronx,Allerton/Pelham Gardens,132989,0.021137086525953273,outside
+91,Brooklyn,Flatlands,282155,0.021080611720508232,outside
+180,Queens,Ozone Park,98129,0.02100296548420956,outside
+115,Staten Island,Grymes Hill/Clifton,50586,0.020736962796030524,outside
+254,Bronx,Williamsbridge/Olinville,289486,0.020401677455904602,outside
+242,Bronx,Van Nest/Morris Park,235124,0.020146816148075057,outside
+72,Brooklyn,East Flatbush/Remsen Village,285527,0.019780966423490597,outside
+77,Brooklyn,East New York/Pennsylvania Avenue,168031,0.019752307609905314,outside
+109,Staten Island,Great Kills,39359,0.019665133768642495,outside
+35,Brooklyn,Brownsville,355853,0.019544587231244363,outside
+101,Queens,Glen Oaks,53565,0.01896760944646691,outside
+23,Staten Island,Bloomfield/Emerson Hill,91396,0.018819204341546675,outside
+19,Queens,Bellerose,52682,0.018754033635776924,outside
+51,Bronx,Co-Op City,219699,0.018434312400147475,outside
+44,Staten Island,Charleston/Tottenville,24759,0.018377155781735936,outside
+10,Queens,Baisley Park,186638,0.0178259518426044,outside
+5,Staten Island,Arden Heights,16416,0.017543859649122806,outside
+81,Bronx,Eastchester,165110,0.017321785476349102,outside
+117,Queens,Hammels/Arverne,96114,0.01709428387123624,outside
+130,Queens,Jamaica,443133,0.016631575621765926,outside
+222,Brooklyn,Starrett City,71756,0.015552706393890406,outside
+206,Staten Island,Saint George/New Brighton,119463,0.015218101001983878,outside
+216,Queens,South Ozone Park,373180,0.015212497990245995,outside
+191,Queens,Queens Village,172089,0.014661018426511864,outside
+122,Queens,Hollis,71089,0.014587348253597603,outside
+207,Queens,Saint Michaels Cemetery/Woodside,9806,0.014582908423414236,outside
+187,Staten Island,Port Richmond,43081,0.014066525846660941,outside
+76,Brooklyn,East New York,629296,0.013991825786275457,outside
+39,Brooklyn,Canarsie,420972,0.013114886500764896,outside
+156,Staten Island,Mariners Harbor,80807,0.013068174786837774,outside
+99,Staten Island,Freshkills Park,1215,0.012345679012345678,outside
+218,Queens,Springfield Gardens North,123287,0.011258283517321372,outside
+86,Queens,Far Rockaway,137547,0.01097806567936778,outside
+205,Queens,Saint Albans,246597,0.010831437527626046,outside
+215,Queens,South Jamaica,183368,0.010770690633043933,outside
+219,Queens,Springfield Gardens South,110255,0.010530134687769262,outside
+139,Queens,Laurelton,114024,0.009217357749245772,outside
+203,Queens,Rosedale,115781,0.007997858025064562,outside

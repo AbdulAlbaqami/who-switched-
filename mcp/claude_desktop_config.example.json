@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "who-switched-atlas": {
+      "command": "npx",
+      "args": ["-y", "mongodb-mcp-server@3.5.0", "--readOnly"],
+      "env": {
+        "MDB_MCP_CONNECTION_STRING": "mongodb+srv://<read-only-user>:<password>@<cluster-host>/?retryWrites=true&w=majority",
+        "MDB_MCP_READ_ONLY": "true",
+        "MDB_MCP_DISABLED_TOOLS": "connect,disconnect,export,atlas,atlas-local,assistant",
+        "MDB_MCP_TELEMETRY": "disabled",
+        "DO_NOT_TRACK": "1",
+        "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  }
+}

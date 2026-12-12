@@ -1,0 +1,18 @@
+[
+  {"$match": {"month": {"$gte": "2024-01", "$lte": "2025-12"}}},
+  {"$project": {"_id": 0,
+                "year": {"$toInt": {"$substrBytes": ["$month", 0, 4]}},
+                "s": {"$objectToArray": "$services"}}},
+  {"$unwind": "$s"},
+  {"$match": {"s.k": {"$in": ["uber", "lyft", "yellow"]}}},
+  {"$project": {"year": 1,
+                "toll_trips": "$s.v.toll_trips",
+                "label": {"$cond": [{"$in": ["$s.k", ["uber", "lyft"]]}, ["$s.k", "uber + lyft"], ["$s.k"]]}}},
+  {"$unwind": "$label"},
+  {"$group": {"_id": "$label",
+              "trips_2024": {"$sum": {"$cond": [{"$eq": ["$year", 2024]}, "$toll_trips", 0]}},
+              "trips_2025": {"$sum": {"$cond": [{"$eq": ["$year", 2025]}, "$toll_trips", 0]}}}},
+  {"$project": {"_id": 0, "services": "$_id", "trips_2024": 1, "trips_2025": 1,
+                "change": {"$subtract": [{"$divide": ["$trips_2025", "$trips_2024"]}, 1]}}},
+  {"$sort": {"services": 1}}
+]

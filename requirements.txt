@@ -1,0 +1,5 @@
+duckdb>=1.1
+pandas
+matplotlib
+jupyter
+pymongo>=4.10

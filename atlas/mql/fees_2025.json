@@ -1,0 +1,16 @@
+[
+  {"$match": {"month": {"$gte": "2025-01", "$lte": "2025-12"}}},
+  {"$project": {"_id": 0, "s": {"$objectToArray": "$services"}}},
+  {"$unwind": "$s"},
+  {"$group": {"_id": "$s.k",
+              "fees": {"$sum": "$s.v.fee_sum"},
+              "fee_paid_trips": {"$sum": "$s.v.fee_paid_trips"}}},
+  {"$group": {"_id": null,
+              "all_fees": {"$sum": "$fees"},
+              "rows": {"$push": {"service": "$_id", "fees": "$fees", "fee_paid_trips": "$fee_paid_trips"}}}},
+  {"$unwind": "$rows"},
+  {"$project": {"_id": 0, "service": "$rows.service", "fees": "$rows.fees",
+                "fee_paid_trips": "$rows.fee_paid_trips",
+                "share_of_fees": {"$divide": ["$rows.fees", "$all_fees"]}}},
+  {"$sort": {"fees": -1}}
+]

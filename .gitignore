@@ -1,0 +1,32 @@
+# Python and Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data: never committed (the README says where it comes from)
+data/
+*.parquet
+*.part
+*.duckdb
+*.duckdb.wal
+
+# Secrets: real values live only in .env; the repo ships .env.example
+.env
+.env.*
+!.env.example
+*.pem
+*-key.json
+*credentials*.json
+application_default_credentials.json
+mcp/*.local.json
+
+# OS
+.DS_Store
+
+# Results and write-ups: generated or kept outside the repo
+outputs/*
+!outputs/.gitkeep
+ai_workflow/
+docs/
+atlas/ask_it_twice.md
+mcp/demo_questions.md
